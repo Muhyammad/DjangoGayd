@@ -1,0 +1,10 @@
+venv/
+ .pylintrc
+ __pucahe__/
+
+ .vscode
+ .idea
+ .env
+
+ db.sqlite3
+ media/
